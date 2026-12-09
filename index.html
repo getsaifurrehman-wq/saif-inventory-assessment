@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -36,8 +35,11 @@
             </nav>
 
             <div class="sidebar-footer">
-                <span class="online-dot"></span>
-                System Online
+                <div class="status-pill">
+                    <span class="online-dot"></span>
+                    System Online
+                </div>
+                <p class="version-text">SAIF-006 &middot; v1.0</p>
             </div>
         </aside>
 
@@ -45,209 +47,167 @@
             <header class="topbar">
                 <div>
                     <h1>Inventory Dashboard</h1>
-                    <p>Welcome back! Here's your inventory overview.</p>
+                    <p>Real-time stock monitoring and warehouse overview</p>
                 </div>
 
-                <div class="user-profile">
-                    <div class="avatar">SA</div>
-                    <div>
-                        <strong>Administrator</strong>
-                        <span>Inventory Manager</span>
+                <div class="topbar-right">
+                    <span class="store-badge">Electronics Store</span>
+                    <div class="user-profile">
+                        <div class="avatar">SA</div>
+                        <div>
+                            <strong>Saif Ur Rehman</strong>
+                            <span>Inventory Manager</span>
+                        </div>
                     </div>
                 </div>
             </header>
 
-            <section id="dashboard">
-                <div class="section-heading">
-                    <div>
-                        <h2>Overview</h2>
-                        <p>Current inventory statistics</p>
-                    </div>
-                    <span class="date-label">Electronics Store</span>
-                </div>
-
-                <div class="stats-grid">
-                    <div class="stat-card">
-                        <div class="stat-icon blue">▤</div>
+            <section id="dashboard" class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-top">
                         <p>Total Products</p>
-                        <h3>10</h3>
-                        <span>Registered products</span>
+                        <div class="stat-icon blue">▤</div>
                     </div>
+                    <h3>10</h3>
+                    <span>Registered SKUs</span>
+                </div>
 
-                    <div class="stat-card">
-                        <div class="stat-icon green">▣</div>
+                <div class="stat-card">
+                    <div class="stat-top">
                         <p>Available Stock</p>
-                        <h3>83</h3>
-                        <span>Total units available</span>
+                        <div class="stat-icon green">▣</div>
                     </div>
+                    <h3>83</h3>
+                    <span>Total units in warehouse</span>
+                </div>
 
-                    <div class="stat-card">
-                        <div class="stat-icon orange">!</div>
+                <div class="stat-card">
+                    <div class="stat-top">
                         <p>Low Stock</p>
-                        <h3>3</h3>
-                        <span>Products need attention</span>
+                        <div class="stat-icon orange">!</div>
                     </div>
+                    <h3>3</h3>
+                    <span>Items with 1–5 units</span>
+                </div>
 
-                    <div class="stat-card">
-                        <div class="stat-icon red">×</div>
+                <div class="stat-card">
+                    <div class="stat-top">
                         <p>Out of Stock</p>
-                        <h3>1</h3>
-                        <span>Products unavailable</span>
+                        <div class="stat-icon red">×</div>
                     </div>
+                    <h3>1</h3>
+                    <span>Requires restocking</span>
                 </div>
             </section>
 
-            <section id="inventory" class="content-section">
-                <div class="section-heading">
-                    <div>
-                        <h2>Inventory List</h2>
-                        <p>Manage and monitor your products</p>
-                    </div>
-                    <span class="product-count">10 Products</span>
-                </div>
-
-                <div class="table-container">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Product ID</th>
-                                <th>Product Name</th>
-                                <th>Category</th>
-                                <th>Unit Price</th>
-                                <th>Quantity</th>
-                                <th>Stock Status</th>
-                            </tr>
-                        </thead>
-
-                        <tbody>
-                            <tr>
-                                <td>#101</td>
-                                <td class="product-name">Laptop</td>
-                                <td>Computers</td>
-                                <td>Rs. 120,000</td>
-                                <td>12</td>
-                                <td><span class="status in-stock">In Stock</span></td>
-                            </tr>
-                            <tr>
-                                <td>#102</td>
-                                <td class="product-name">Keyboard</td>
-                                <td>Accessories</td>
-                                <td>Rs. 2,500</td>
-                                <td>4</td>
-                                <td><span class="status low-stock">Low Stock</span></td>
-                            </tr>
-                            <tr>
-                                <td>#103</td>
-                                <td class="product-name">Mouse</td>
-                                <td>Accessories</td>
-                                <td>Rs. 1,500</td>
-                                <td>20</td>
-                                <td><span class="status in-stock">In Stock</span></td>
-                            </tr>
-                            <tr>
-                                <td>#104</td>
-                                <td class="product-name">Monitor</td>
-                                <td>Displays</td>
-                                <td>Rs. 35,000</td>
-                                <td>8</td>
-                                
-                </div>
-            </section>
-
-            <footer id="reports" class="footer">
-                <p>TechStore Inventory Management System</p>
-                <p>Frontend Assessment | SAIF-006</p>
-            </footer>
-        </main>
-    </div><td><span class="status in-stock">In Stock</span></td>
-                            </tr>
-                            <tr>
-                                <td>#105</td>
-                                <td class="product-name">Headphones</td>
-                                <td>Audio</td>
-                                <td>Rs. 5,000</td>
-                                <td>0</td>
-                                <td><span class="status out-stock">Out of Stock</span></td>
-                            </tr>
-                            <tr>
-                                <td>#106</td>
-                                <td class="product-name">Printer</td>
-                                <td>Office</td>
-                                <td>Rs. 28,000</td>
-                                <td>3</td>
-                                <td><span class="status low-stock">Low Stock</span></td>
-                            </tr>
-                            <tr>
-                                <td>#107</td>
-                                <td class="product-name">USB Drive</td>
-                                <td>Storage</td>
-                                <td>Rs. 1,200</td>
-                                <td>15</td>
-                                <td><span class="status in-stock">In Stock</span></td>
-                            </tr>
-                            <tr>
-                                <td>#108</td>
-                                <td class="product-name">Speakers</td>
-                                <td>Audio</td>
-                                <td>Rs. 4,500</td>
-                                <td>6</td>
-                                <td><span class="status in-stock">In Stock</span></td>
-                            </tr>
-                            <tr>
-                                <td>#109</td>
-                                <td class="product-name">Webcam</td>
-                                <td>Accessories</td>
-                                <td>Rs. 6,500</td>
-                                <td>5</td>
-                                <td><span class="status low-stock">Low Stock</span></td>
-                            </tr>
-                            <tr>
-                                <td>#110</td>
-                                <td class="product-name">Charger</td>
-                                <td>Accessories</td>
-                                <td>Rs. 2,000</td>
-                                <td>10</td>
-                                <td><span class="status in-stock">In Stock</span></td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </section>
-
-            <section id="stock-management" class="content-section">
-                <div class="section-heading">
-                    <div>
-                        <h2>Stock Management</h2>
-                        <p>Record incoming and outgoing stock</p>
-                    </div>
-                </div>
-
-                <div class="form-card">
-                    <form>
-                        <div class="form-grid">
-                            <div class="form-group">
-                                <label for="product-id">Product ID</label>
-                                <input type="number" id="product-id" placeholder="Enter product ID">
-                            </div>
-
-                            <div class="form-group">
-                                <label for="transaction-type">Transaction Type</label>
-                                <select id="transaction-type">
-                                    <option value="">Select transaction</option>
-                                    <option value="in">Stock In</option>
-                                    <option value="out">Stock Out</option>
-                                </select>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="quantity">Transaction Quantity</label>
-                                <input type="number" id="quantity" placeholder="Enter quantity">
-                            </div>
+            <div class="workspace-grid">
+                <section id="inventory" class="panel table-panel">
+                    <div class="panel-header">
+                        <div>
+                            <h2>Inventory List</h2>
+                            <p>Complete product catalog and stock levels</p>
                         </div>
+                        <span class="product-count">10 Products</span>
+                    </div>
 
-                        <button type="button" class="submit-button">
-                            Submit Transaction
-                        </button>
-                    </form>
-</body>
-</html>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Product Name</th>
+                                    <th>Category</th>
+                                    <th>Unit Price</th>
+                                    <th>Qty</th>
+                                    <th>Stock Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="id-cell">#101</td>
+                                    <td class="product-name">Laptop</td>
+                                    <td><span class="cat-tag">Computers</span></td>
+                                    <td>Rs. 120,000</td>
+                                    <td class="qty-cell">12</td>
+                                    <td><span class="status in-stock">In Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="id-cell">#102</td>
+                                    <td class="product-name">Keyboard</td>
+                                    <td><span class="cat-tag">Accessories</span></td>
+                                    <td>Rs. 2,500</td>
+                                    <td class="qty-cell">4</td>
+                                    <td><span class="status low-stock">Low Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="id-cell">#103</td>
+                                    <td class="product-name">Mouse</td>
+                                    <td><span class="cat-tag">Accessories</span></td>
+                                    <td>Rs. 1,500</td>
+                                    <td class="qty-cell">20</td>
+                                    <td><span class="status in-stock">In Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="id-cell">#104</td>
+                                    <td class="product-name">Monitor</td>
+                                    <td><span class="cat-tag">Displays</span></td>
+                                    <td>Rs. 35,000</td>
+                                    <td class="qty-cell">8</td>
+                                    <td><span class="status in-stock">In Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="id-cell">#105</td>
+                                    <td class="product-name">Headphones</td>
+                                    <td><span class="cat-tag">Audio</span></td>
+                                    <td>Rs. 5,000</td>
+                                    <td class="qty-cell">0</td>
+                                    <td><span class="status out-stock">Out of Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="id-cell">#106</td>
+                                    <td class="product-name">Printer</td>
+                                    <td><span class="cat-tag">Office</span></td>
+                                    <td>Rs. 28,000</td>
+                                    <td class="qty-cell">3</td>
+                                    <td><span class="status low-stock">Low Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="id-cell">#107</td>
+                                    <td class="product-name">USB Drive</td>
+                                    <td><span class="cat-tag">Storage</span></td>
+                                    <td>Rs. 1,200</td>
+                                    <td class="qty-cell">15</td>
+                                    <td><span class="status in-stock">In Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="id-cell">#108</td>
+                                    <td class="product-name">Speakers</td>
+                                    <td><span class="cat-tag">Audio</span></td>
+                                    <td>Rs. 4,500</td>
+                                    <td class="qty-cell">6</td>
+                                    <td><span class="status in-stock">In Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="id-cell">#109</td>
+                                    <td class="product-name">Webcam</td>
+                                    <td><span class="cat-tag">Accessories</span></td>
+                                    <td>Rs. 6,500</td>
+                                    <td class="qty-cell">5</td>
+                                    <td><span class="status low-stock">Low Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="id-cell">#110</td>
+                                    <td class="product-name">Charger</td>
+                                    <td><span class="cat-tag">Accessories</span></td>
+                                    <td>Rs. 2,000</td>
+                                    <td class="qty-cell">10</td>
+                                    <td><span class="status in-stock">In Stock</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <div class="right-column">
+                    <section id="stock-management" class="panel form-panel">
+                        <div class="panel-header">
