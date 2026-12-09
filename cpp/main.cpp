@@ -1,9 +1,7 @@
-
 #include <iostream>
 #include <iomanip>
 #include <string>
 #include <sstream>
-#include <limits>
 using namespace std;
 
 struct Product {
@@ -86,7 +84,12 @@ void viewProducts() {
 void searchProduct() {
     int id;
 
-    if (!readNumber("Enter Product ID: ", id)) return;
+    if (!readNumber("Enter Product ID (or 0 to cancel): ", id)) return;
+
+    if (id == 0) {
+        cout << "Search cancelled.\n";
+        return;
+    }
 
     int index = getProductIndex(id);
 
@@ -109,7 +112,12 @@ void searchProduct() {
 void updateStock(bool add) {
     int id, quantity;
 
-    if (!readNumber("Enter Product ID: ", id)) return;
+    if (!readNumber("Enter Product ID (or 0 to cancel): ", id)) return;
+
+    if (id == 0) {
+        cout << "Transaction cancelled.\n";
+        return;
+    }
 
     int index = getProductIndex(id);
 
@@ -180,7 +188,7 @@ void totalInventoryValue() {
 }
 
 int main() {
-    int choice;
+    int choice = 0;
 
     do {
         cout << "\n========== INVENTORY MANAGEMENT SYSTEM ==========\n";
