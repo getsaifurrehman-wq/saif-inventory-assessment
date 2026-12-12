@@ -1,0 +1,7 @@
+[200~*.exe
+*.out
+*.o
+*.tmp
+inventory_app
+test_runner
+benchmark_runner

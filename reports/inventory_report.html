@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechStore Inventory &amp; Audit Report</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;background:#f1f5f9;color:#0f172a;padding:24px;line-height:1.5}
+.container{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+.header{background:linear-gradient(135deg,#0f172a,#1e293b);color:#fff;padding:24px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.header h1{font-size:22px}.header p{color:#94a3b8;font-size:13px;margin-top:4px}
+.timestamp{background:rgba(255,255,255,0.1);padding:8px 14px;border-radius:8px;font-size:12px;color:#e2e8f0}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.card{background:#fff;padding:16px;border-radius:10px;border:1px solid #e2e8f0}
+.card span{font-size:12px;color:#64748b;font-weight:600}.card h2{font-size:22px;margin-top:6px;color:#0f172a}
+.alert-box{background:#fef2f2;border:1px solid #fecaca;color:#991b1b;padding:16px;border-radius:10px}
+.warn-box{background:#fffbeb;border:1px solid #fde68a;color:#92400e;padding:16px;border-radius:10px}
+.ok-box{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;padding:14px;border-radius:10px;font-size:13px;font-weight:600}
+.panel{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:18px}
+.panel h3{font-size:16px;margin-bottom:12px;color:#0f172a}
+.table-wrap{width:100%;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px;text-align:left}
+th{background:#f8fafc;color:#475569;padding:10px 12px;border-bottom:1px solid #e2e8f0;font-size:11px;text-transform:uppercase}
+td{padding:10px 12px;border-bottom:1px solid #f1f5f9;color:#334155}
+.badge{display:inline-block;padding:3px 9px;border-radius:20px;font-size:11px;font-weight:600}
+.in{background:#dcfce7;color:#15803d}.low{background:#fef3c7;color:#b45309}.out{background:#fee2e2;color:#b91c1c}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:850px){.two-col{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header"><div><h1>Inventory &amp; Transaction Audit Report</h1><p>Generated directly from C++17 Inventory Engine (SAIF-007)</p></div><div class="timestamp">Generated: 2026-12-12 15:59:12</div></div>
+<div class="ok-box">Data Integrity Verified: Product balances match transaction history with zero discrepancies.</div>
+<div class="grid-cards">
+<div class="card"><span>Total Registered Products</span><h2>10</h2></div>
+<div class="card"><span>Active / Archived</span><h2>10 / 0</h2></div>
+<div class="card"><span>Total Available Stock</span><h2>83</h2></div>
+<div class="card"><span>Total Inventory Valuation</span><h2>Rs. 1941500.00</h2></div>
+<div class="card"><span>Low Stock / Out of Stock</span><h2>3 / 1</h2></div>
+</div>
+<div class="panel"><h3>Category Summaries</h3><div class="table-wrap"><table><thead><tr><th>Category</th><th>Active Products</th><th>Total Stock</th><th>Low Stock</th><th>Out of Stock</th><th>Category Valuation</th></tr></thead><tbody>
+<tr><td>Accessories</td><td>4</td><td>39</td><td>2</td><td>0</td><td>Rs. 92500.00</td></tr>
+<tr><td>Audio</td><td>2</td><td>6</td><td>0</td><td>1</td><td>Rs. 27000.00</td></tr>
+<tr><td>Computers</td><td>1</td><td>12</td><td>0</td><td>0</td><td>Rs. 1440000.00</td></tr>
+<tr><td>Displays</td><td>1</td><td>8</td><td>0</td><td>0</td><td>Rs. 280000.00</td></tr>
+<tr><td>Office</td><td>1</td><td>3</td><td>1</td><td>0</td><td>Rs. 84000.00</td></tr>
+<tr><td>Storage</td><td>1</td><td>15</td><td>0</td><td>0</td><td>Rs. 18000.00</td></tr>
+</tbody></table></div></div>
+<div class="panel"><h3>Active Product Inventory Records</h3><div class="table-wrap"><table><thead><tr><th>ID</th><th>Name</th><th>Description</th><th>Category</th><th>Unit Price</th><th>Threshold</th><th>Quantity</th><th>Status</th></tr></thead><tbody>
+<tr><td>#101</td><td>Laptop</td><td>15-inch business laptop</td><td>Computers</td><td>Rs. 120000.00</td><td>5</td><td>12</td><td><span class="badge in">In Stock</span></td></tr>
+<tr><td>#102</td><td>Keyboard</td><td>Mechanical wired keyboard</td><td>Accessories</td><td>Rs. 2500.00</td><td>5</td><td>4</td><td><span class="badge low">Low Stock</span></td></tr>
+<tr><td>#103</td><td>Mouse</td><td>Wireless optical mouse</td><td>Accessories</td><td>Rs. 1500.00</td><td>5</td><td>20</td><td><span class="badge in">In Stock</span></td></tr>
+<tr><td>#104</td><td>Monitor</td><td>24-inch IPS display</td><td>Displays</td><td>Rs. 35000.00</td><td>5</td><td>8</td><td><span class="badge in">In Stock</span></td></tr>
+<tr><td>#105</td><td>Headphones</td><td>Noise-isolating headset</td><td>Audio</td><td>Rs. 5000.00</td><td>5</td><td>0</td><td><span class="badge out">Out of Stock</span></td></tr>
+<tr><td>#106</td><td>Printer</td><td>Laser office printer</td><td>Office</td><td>Rs. 28000.00</td><td>5</td><td>3</td><td><span class="badge low">Low Stock</span></td></tr>
+<tr><td>#107</td><td>USB Drive</td><td>64GB USB 3.0 flash drive</td><td>Storage</td><td>Rs. 1200.00</td><td>5</td><td>15</td><td><span class="badge in">In Stock</span></td></tr>
+<tr><td>#108</td><td>Speakers</td><td>Stereo desktop speakers</td><td>Audio</td><td>Rs. 4500.00</td><td>5</td><td>6</td><td><span class="badge in">In Stock</span></td></tr>
+<tr><td>#109</td><td>Webcam</td><td>1080p HD USB webcam</td><td>Accessories</td><td>Rs. 6500.00</td><td>5</td><td>5</td><td><span class="badge low">Low Stock</span></td></tr>
+<tr><td>#110</td><td>Charger</td><td>65W USB-C fast charger</td><td>Accessories</td><td>Rs. 2000.00</td><td>5</td><td>10</td><td><span class="badge in">In Stock</span></td></tr>
+</tbody></table></div></div>
+<div class="two-col">
+<div class="panel"><h3>Low-Stock &amp; Out-of-Stock Alerts</h3><div class="table-wrap"><table><thead><tr><th>ID</th><th>Product</th><th>Qty</th><th>Threshold</th><th>Status</th></tr></thead><tbody>
+<tr><td>#105</td><td>Headphones</td><td>0</td><td>5</td><td><span class="badge out">Out of Stock</span></td></tr>
+<tr><td>#109</td><td>Webcam</td><td>5</td><td>5</td><td><span class="badge low">Low Stock</span></td></tr>
+<tr><td>#106</td><td>Printer</td><td>3</td><td>5</td><td><span class="badge low">Low Stock</span></td></tr>
+<tr><td>#102</td><td>Keyboard</td><td>4</td><td>5</td><td><span class="badge low">Low Stock</span></td></tr>
+</tbody></table></div></div>
+<div class="panel"><h3>Batch Transaction Summaries</h3><div class="table-wrap"><table><thead><tr><th>Batch ID</th><th>Movements</th><th>Timestamp</th></tr></thead><tbody>
+<tr><td colspan="3">No batch transactions recorded yet.</td></tr>
+</tbody></table></div></div>
+</div>
+Recent TransactionsTX IDProduct IDTypePrev QtyDeltaResulting QtyBatchReferenceDescriptionTimestamp
+#9#110RECEIPT0+1010-INIT-SEEDInitial opening stock2026-12-12 15:59:12
+#8#109RECEIPT0+55-INIT-SEEDInitial opening stock2026-12-12 15:59:12
+#7#108RECEIPT0+66-INIT-SEEDInitial opening stock2026-12-12 15:59:12
+#6#107RECEIPT0+1515-INIT-SEEDInitial opening stock2026-12-12 15:59:12
+#5#106RECEIPT0+33-INIT-SEEDInitial opening stock2026-12-12 15:59:12
+#4#104RECEIPT0+88-INIT-SEEDInitial opening stock2026-12-12 15:59:12
+#3#103RECEIPT0+2020-INIT-SEEDInitial opening stock2026-12-12 15:59:12
+#2#102RECEIPT0+44-INIT-SEEDInitial opening stock2026-12-12 15:59:12
+#1#101RECEIPT0+1212-INIT-SEEDInitial opening stock2026-12-12 15:59:12
+
+
+
+

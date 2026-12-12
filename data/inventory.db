@@ -1,0 +1,22 @@
+SAIF_INVENTORY_DB|1
+COUNTS|10|9
+PROD|101|Laptop|15-inch business laptop|Computers|12000000|5|12|0
+PROD|102|Keyboard|Mechanical wired keyboard|Accessories|250000|5|4|0
+PROD|103|Mouse|Wireless optical mouse|Accessories|150000|5|20|0
+PROD|104|Monitor|24-inch IPS display|Displays|3500000|5|8|0
+PROD|105|Headphones|Noise-isolating headset|Audio|500000|5|0|0
+PROD|106|Printer|Laser office printer|Office|2800000|5|3|0
+PROD|107|USB Drive|64GB USB 3.0 flash drive|Storage|120000|5|15|0
+PROD|108|Speakers|Stereo desktop speakers|Audio|450000|5|6|0
+PROD|109|Webcam|1080p HD USB webcam|Accessories|650000|5|5|0
+PROD|110|Charger|65W USB-C fast charger|Accessories|200000|5|10|0
+TX|1|101|RECEIPT|0|12|12|Initial opening stock|INIT-SEED||2026-12-12 15:59:12
+TX|2|102|RECEIPT|0|4|4|Initial opening stock|INIT-SEED||2026-12-12 15:59:12
+TX|3|103|RECEIPT|0|20|20|Initial opening stock|INIT-SEED||2026-12-12 15:59:12
+TX|4|104|RECEIPT|0|8|8|Initial opening stock|INIT-SEED||2026-12-12 15:59:12
+TX|5|106|RECEIPT|0|3|3|Initial opening stock|INIT-SEED||2026-12-12 15:59:12
+TX|6|107|RECEIPT|0|15|15|Initial opening stock|INIT-SEED||2026-12-12 15:59:12
+TX|7|108|RECEIPT|0|6|6|Initial opening stock|INIT-SEED||2026-12-12 15:59:12
+TX|8|109|RECEIPT|0|5|5|Initial opening stock|INIT-SEED||2026-12-12 15:59:12
+TX|9|110|RECEIPT|0|10|10|Initial opening stock|INIT-SEED||2026-12-12 15:59:12
+END|10|9
